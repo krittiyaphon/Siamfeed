@@ -1,0 +1,7 @@
+{
+  "name": "ไก่นำโชค - บันทึกรายรับรายจ่าย",
+  "description": "เว็บแอปบันทึกรายรับรายจ่ายสำหรับธุรกิจเนื้อไก่ บริษัท ไก่นำโชค จำกัด พร้อมสรุปผล กราฟ 7 วัน และ Firebase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
